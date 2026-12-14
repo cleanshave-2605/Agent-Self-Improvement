@@ -1,0 +1,1128 @@
+{
+  "metadata": {
+    "model": "qwen2.5-coder-3b-instruct-q4_k_m.gguf",
+    "model_sha256": "724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7",
+    "task_suite_sha256": "d0cd4a87d3cee0e861ff9e84503015ee8e62f780783e2d8f1dc92bedbfcf4328",
+    "runtime": "llama-cpp-python 0.3.38 (CPU)",
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "settings": {
+      "threads": 8,
+      "context_tokens": 2048,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "code_tokens": 384,
+      "attempt_limits": {
+        "single": 1,
+        "retry": 3,
+        "memory": 3
+      }
+    },
+    "development_seeds": [
+      17,
+      18
+    ],
+    "seeds": [
+      42,
+      123
+    ],
+    "trial_policy": "auto",
+    "status": "complete",
+    "memory_entries": [
+      {
+        "id": "rank_word_frequencies:17:2",
+        "task_id": "rank_word_frequencies",
+        "family": "stable_ordering",
+        "failure_tag": "stable-ties",
+        "seed": 17,
+        "attempt": 2,
+        "lesson": "In debugging, it's essential to carefully review the expected and actual outputs to identify discrepancies."
+      }
+    ],
+    "memory_sha256": "13e653e88a6673ad85cfcc251a963a3f6990b6770e24d10799548f5bb4f0a3fa",
+    "development_seconds": 81.28807572799269,
+    "evaluation_seconds": 1164.501273959002,
+    "wall_seconds": 1249.020504155007,
+    "reused_development_attempts": 27,
+    "reused_development_seconds": 325.1371701219905,
+    "development_prompt_tokens": 7902,
+    "development_completion_tokens": 4845,
+    "evaluation_prompt_tokens": 29942,
+    "evaluation_completion_tokens": 13267
+  },
+  "overall": {
+    "single": {
+      "tasks": 24,
+      "solved": 8,
+      "pass_rate": 0.3333333333333333,
+      "mean_attempts_per_solved": 1.0,
+      "seconds": 263.7100028910354,
+      "prompt_tokens": 4022,
+      "completion_tokens": 3493,
+      "api_inference_usd": 0,
+      "delta_pp_vs_retry": -8.333333333333337
+    },
+    "retry": {
+      "tasks": 24,
+      "solved": 10,
+      "pass_rate": 0.4166666666666667,
+      "mean_attempts_per_solved": 1.2,
+      "seconds": 719.7339667130873,
+      "prompt_tokens": 16949,
+      "completion_tokens": 8474,
+      "api_inference_usd": 0,
+      "delta_pp_vs_retry": 0.0
+    },
+    "memory": {
+      "tasks": 24,
+      "solved": 10,
+      "pass_rate": 0.4166666666666667,
+      "mean_attempts_per_solved": 1.2,
+      "seconds": 708.466631651987,
+      "prompt_tokens": 17015,
+      "completion_tokens": 8286,
+      "api_inference_usd": 0,
+      "delta_pp_vs_retry": 0.0
+    }
+  },
+  "by_seed": {
+    "42": {
+      "single": {
+        "tasks": 12,
+        "solved": 3,
+        "pass_rate": 0.25,
+        "mean_attempts_per_solved": 1.0,
+        "seconds": 142.35817679403408,
+        "prompt_tokens": 2011,
+        "completion_tokens": 1915,
+        "api_inference_usd": 0,
+        "delta_pp_vs_retry": 0.0
+      },
+      "retry": {
+        "tasks": 12,
+        "solved": 3,
+        "pass_rate": 0.25,
+        "mean_attempts_per_solved": 1.0,
+        "seconds": 387.4592369840684,
+        "prompt_tokens": 9358,
+        "completion_tokens": 4531,
+        "api_inference_usd": 0,
+        "delta_pp_vs_retry": 0.0
+      },
+      "memory": {
+        "tasks": 12,
+        "solved": 3,
+        "pass_rate": 0.25,
+        "mean_attempts_per_solved": 1.0,
+        "seconds": 397.3865966040321,
+        "prompt_tokens": 9437,
+        "completion_tokens": 4670,
+        "api_inference_usd": 0,
+        "delta_pp_vs_retry": 0.0
+      }
+    },
+    "123": {
+      "single": {
+        "tasks": 12,
+        "solved": 5,
+        "pass_rate": 0.4166666666666667,
+        "mean_attempts_per_solved": 1.0,
+        "seconds": 121.35182609700132,
+        "prompt_tokens": 2011,
+        "completion_tokens": 1578,
+        "api_inference_usd": 0,
+        "delta_pp_vs_retry": -16.666666666666668
+      },
+      "retry": {
+        "tasks": 12,
+        "solved": 7,
+        "pass_rate": 0.5833333333333334,
+        "mean_attempts_per_solved": 1.2857142857142858,
+        "seconds": 332.2747297290189,
+        "prompt_tokens": 7591,
+        "completion_tokens": 3943,
+        "api_inference_usd": 0,
+        "delta_pp_vs_retry": 0.0
+      },
+      "memory": {
+        "tasks": 12,
+        "solved": 7,
+        "pass_rate": 0.5833333333333334,
+        "mean_attempts_per_solved": 1.2857142857142858,
+        "seconds": 311.0800350479549,
+        "prompt_tokens": 7578,
+        "completion_tokens": 3616,
+        "api_inference_usd": 0,
+        "delta_pp_vs_retry": 0.0
+      }
+    }
+  },
+  "task_seed_pairs": 24,
+  "partial_task_seed_pairs_excluded": 0,
+  "paired_outcomes": {
+    "helped": 0,
+    "unchanged": 24,
+    "worse": 0
+  },
+  "paired_outcomes_with_retrieval": {
+    "helped": 0,
+    "unchanged": 3,
+    "worse": 0
+  },
+  "cases": [
+    {
+      "seed": 42,
+      "task_id": "allocate_weighted_units",
+      "family": "integer_arithmetic",
+      "outcome": "unchanged",
+      "retry_solved": false,
+      "memory_solved": false,
+      "retry_attempts": 2,
+      "memory_attempts": 2,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "remainder-order",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": true,
+            "failure_tag": null,
+            "lesson_id": null
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": true,
+            "failure_tag": null,
+            "lesson_id": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 42,
+      "task_id": "balances_with_resets",
+      "family": "state_updates",
+      "outcome": "unchanged",
+      "retry_solved": false,
+      "memory_solved": false,
+      "retry_attempts": 3,
+      "memory_attempts": 3,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 42,
+      "task_id": "count_present_columns",
+      "family": "ragged_lists",
+      "outcome": "unchanged",
+      "retry_solved": true,
+      "memory_solved": true,
+      "retry_attempts": 1,
+      "memory_attempts": 1,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": true,
+            "failure_tag": null,
+            "lesson_id": null
+          }
+        ],
+        "memory": []
+      }
+    },
+    {
+      "seed": 42,
+      "task_id": "dedupe_labels",
+      "family": "text_normalization",
+      "outcome": "unchanged",
+      "retry_solved": false,
+      "memory_solved": false,
+      "retry_attempts": 3,
+      "memory_attempts": 3,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "blank-after-strip",
+            "lesson_id": null
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "blank-after-strip",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "blank-after-strip",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "blank-after-strip",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "blank-after-strip",
+            "lesson_id": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 42,
+      "task_id": "filter_status_changes",
+      "family": "state_updates",
+      "outcome": "unchanged",
+      "retry_solved": false,
+      "memory_solved": false,
+      "retry_attempts": 3,
+      "memory_attempts": 3,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 42,
+      "task_id": "merge_normalized_config",
+      "family": "text_normalization",
+      "outcome": "unchanged",
+      "retry_solved": false,
+      "memory_solved": false,
+      "retry_attempts": 3,
+      "memory_attempts": 3,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "later-overrides",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "later-overrides",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "later-overrides",
+            "lesson_id": null
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "later-overrides",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "later-overrides",
+            "lesson_id": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 42,
+      "task_id": "merge_sorted_events",
+      "family": "stable_ordering",
+      "outcome": "unchanged",
+      "retry_solved": false,
+      "memory_solved": false,
+      "retry_attempts": 3,
+      "memory_attempts": 3,
+      "lesson_ids": [
+        "rank_word_frequencies:17:2"
+      ],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": "rank_word_frequencies:17:2"
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": "rank_word_frequencies:17:2"
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 42,
+      "task_id": "rank_records",
+      "family": "stable_ordering",
+      "outcome": "unchanged",
+      "retry_solved": true,
+      "memory_solved": true,
+      "retry_attempts": 1,
+      "memory_attempts": 1,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": true,
+            "failure_tag": null,
+            "lesson_id": null
+          }
+        ],
+        "memory": []
+      }
+    },
+    {
+      "seed": 42,
+      "task_id": "rolling_maxima",
+      "family": "boundaries",
+      "outcome": "unchanged",
+      "retry_solved": true,
+      "memory_solved": true,
+      "retry_attempts": 1,
+      "memory_attempts": 1,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": true,
+            "failure_tag": null,
+            "lesson_id": null
+          }
+        ],
+        "memory": []
+      }
+    },
+    {
+      "seed": 42,
+      "task_id": "round_cash_amounts",
+      "family": "integer_arithmetic",
+      "outcome": "unchanged",
+      "retry_solved": false,
+      "memory_solved": false,
+      "retry_attempts": 3,
+      "memory_attempts": 3,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "half-ties",
+            "lesson_id": null
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "half-ties",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "half-ties",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "half-ties",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "half-ties",
+            "lesson_id": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 42,
+      "task_id": "split_range",
+      "family": "boundaries",
+      "outcome": "unchanged",
+      "retry_solved": false,
+      "memory_solved": false,
+      "retry_attempts": 3,
+      "memory_attempts": 3,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "right-exclusive",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "right-exclusive",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "right-exclusive",
+            "lesson_id": null
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "right-exclusive",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "right-exclusive",
+            "lesson_id": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 42,
+      "task_id": "transpose_with_fill",
+      "family": "ragged_lists",
+      "outcome": "unchanged",
+      "retry_solved": false,
+      "memory_solved": false,
+      "retry_attempts": 3,
+      "memory_attempts": 3,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "empty-input",
+            "lesson_id": null
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "empty-input",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "empty-input",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "empty-input",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "empty-input",
+            "lesson_id": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 123,
+      "task_id": "allocate_weighted_units",
+      "family": "integer_arithmetic",
+      "outcome": "unchanged",
+      "retry_solved": false,
+      "memory_solved": false,
+      "retry_attempts": 3,
+      "memory_attempts": 3,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "remainder-order",
+            "lesson_id": null
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "remainder-order",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "remainder-order",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "remainder-order",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "remainder-order",
+            "lesson_id": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 123,
+      "task_id": "balances_with_resets",
+      "family": "state_updates",
+      "outcome": "unchanged",
+      "retry_solved": false,
+      "memory_solved": false,
+      "retry_attempts": 3,
+      "memory_attempts": 3,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "keyed-state",
+            "lesson_id": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 123,
+      "task_id": "count_present_columns",
+      "family": "ragged_lists",
+      "outcome": "unchanged",
+      "retry_solved": true,
+      "memory_solved": true,
+      "retry_attempts": 1,
+      "memory_attempts": 1,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": true,
+            "failure_tag": null,
+            "lesson_id": null
+          }
+        ],
+        "memory": []
+      }
+    },
+    {
+      "seed": 123,
+      "task_id": "dedupe_labels",
+      "family": "text_normalization",
+      "outcome": "unchanged",
+      "retry_solved": true,
+      "memory_solved": true,
+      "retry_attempts": 2,
+      "memory_attempts": 2,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "blank-after-strip",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": true,
+            "failure_tag": null,
+            "lesson_id": null
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": true,
+            "failure_tag": null,
+            "lesson_id": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 123,
+      "task_id": "filter_status_changes",
+      "family": "state_updates",
+      "outcome": "unchanged",
+      "retry_solved": true,
+      "memory_solved": true,
+      "retry_attempts": 1,
+      "memory_attempts": 1,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": true,
+            "failure_tag": null,
+            "lesson_id": null
+          }
+        ],
+        "memory": []
+      }
+    },
+    {
+      "seed": 123,
+      "task_id": "merge_normalized_config",
+      "family": "text_normalization",
+      "outcome": "unchanged",
+      "retry_solved": true,
+      "memory_solved": true,
+      "retry_attempts": 1,
+      "memory_attempts": 1,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": true,
+            "failure_tag": null,
+            "lesson_id": null
+          }
+        ],
+        "memory": []
+      }
+    },
+    {
+      "seed": 123,
+      "task_id": "merge_sorted_events",
+      "family": "stable_ordering",
+      "outcome": "unchanged",
+      "retry_solved": false,
+      "memory_solved": false,
+      "retry_attempts": 3,
+      "memory_attempts": 3,
+      "lesson_ids": [
+        "rank_word_frequencies:17:2"
+      ],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": null
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": "rank_word_frequencies:17:2"
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": "rank_word_frequencies:17:2"
+          }
+        ]
+      }
+    },
+    {
+      "seed": 123,
+      "task_id": "rank_records",
+      "family": "stable_ordering",
+      "outcome": "unchanged",
+      "retry_solved": false,
+      "memory_solved": false,
+      "retry_attempts": 3,
+      "memory_attempts": 3,
+      "lesson_ids": [
+        "rank_word_frequencies:17:2"
+      ],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": "rank_word_frequencies:17:2"
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": "rank_word_frequencies:17:2"
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "stable-ties",
+            "lesson_id": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 123,
+      "task_id": "rolling_maxima",
+      "family": "boundaries",
+      "outcome": "unchanged",
+      "retry_solved": true,
+      "memory_solved": true,
+      "retry_attempts": 1,
+      "memory_attempts": 1,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": true,
+            "failure_tag": null,
+            "lesson_id": null
+          }
+        ],
+        "memory": []
+      }
+    },
+    {
+      "seed": 123,
+      "task_id": "round_cash_amounts",
+      "family": "integer_arithmetic",
+      "outcome": "unchanged",
+      "retry_solved": false,
+      "memory_solved": false,
+      "retry_attempts": 3,
+      "memory_attempts": 3,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "half-ties",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "half-ties",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "half-ties",
+            "lesson_id": null
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": false,
+            "failure_tag": "half-ties",
+            "lesson_id": null
+          },
+          {
+            "attempt": 3,
+            "public_pass": false,
+            "failure_tag": "half-ties",
+            "lesson_id": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 123,
+      "task_id": "split_range",
+      "family": "boundaries",
+      "outcome": "unchanged",
+      "retry_solved": true,
+      "memory_solved": true,
+      "retry_attempts": 1,
+      "memory_attempts": 1,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": true,
+            "failure_tag": null,
+            "lesson_id": null
+          }
+        ],
+        "memory": []
+      }
+    },
+    {
+      "seed": 123,
+      "task_id": "transpose_with_fill",
+      "family": "ragged_lists",
+      "outcome": "unchanged",
+      "retry_solved": true,
+      "memory_solved": true,
+      "retry_attempts": 2,
+      "memory_attempts": 2,
+      "lesson_ids": [],
+      "tag_mismatches": [],
+      "trace": {
+        "shared": [
+          {
+            "attempt": 1,
+            "public_pass": false,
+            "failure_tag": "empty-input",
+            "lesson_id": null
+          }
+        ],
+        "memory": [
+          {
+            "attempt": 2,
+            "public_pass": true,
+            "failure_tag": null,
+            "lesson_id": null
+          }
+        ],
+        "retry": [
+          {
+            "attempt": 2,
+            "public_pass": true,
+            "failure_tag": null,
+            "lesson_id": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "rank_word_frequencies:17:2",
+    "task_id": "rank_word_frequencies",
+    "family": "stable_ordering",
+    "failure_tag": "stable-ties",
+    "seed": 17,
+    "attempt": 2,
+    "lesson": "In debugging, it's essential to carefully review the expected and actual outputs to identify discrepancies."
+  }
+]

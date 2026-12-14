@@ -1,0 +1,19 @@
+{
+  "status": "incomplete",
+  "seeds": [],
+  "restored_from_invocation": true,
+  "model_sha256": "724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7",
+  "task_suite_sha256": "d0cd4a87d3cee0e861ff9e84503015ee8e62f780783e2d8f1dc92bedbfcf4328",
+  "settings": {
+    "threads": 8,
+    "context_tokens": 2048,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "code_tokens": 384,
+    "attempt_limits": {
+      "single": 1,
+      "retry": 3,
+      "memory": 3
+    }
+  }
+}
